@@ -1,0 +1,126 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abhay Pratap Singh — Portfolio</title>
+  <meta name="description" content="Portfolio of Abhay Pratap Singh — Final-year BCA student, aspiring Data Analyst." />
+  <style>
+    :root{
+      --accent:#2b7aa3;
+      --muted:#6b7280;
+      --bg:#f7fafc;
+      --card:#ffffff;
+      --maxw:900px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    body{margin:0;background:var(--bg);color:#0f172a;display:flex;justify-content:center;padding:32px;}
+    .container{width:100%;max-width:var(--maxw);}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .avatar{width:86px;height:86px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#1f6a8a);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0;color:var(--muted)}
+    .card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 6px 16px rgba(15,23,42,0.06);margin-bottom:14px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:14px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr} .right{order:2}}
+    .section-title{font-size:14px;color:var(--accent);margin-bottom:8px;font-weight:600}
+    .skills span{display:inline-block;background:#eef6fb;color:var(--accent);padding:6px 10px;border-radius:999px;margin:4px 6px 4px 0;font-size:13px}
+    .projects .project{border-radius:8px;padding:12px;margin-bottom:10px;border:1px solid #eef2f6;background:linear-gradient(180deg,rgba(255,255,255,0.6),transparent)}
+    .project h3{margin:0;font-size:16px}
+    .project p{margin:6px 0;color:var(--muted);font-size:14px}
+    .meta{font-size:13px;color:var(--muted)}
+    footer{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
+    a.button{display:inline-block;padding:8px 12px;background:var(--accent);color:white;border-radius:8px;text-decoration:none;font-weight:600;margin-right:8px}
+    .contact-row{display:flex;flex-direction:column;gap:6px}
+    .cert-list li{margin-bottom:6px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">AP</div>
+      <div>
+        <h1>Abhay Pratap Singh</h1>
+        <p class="lead">Final-year BCA student at Naraina Engineering College — Aspiring Data Analyst</p>
+        <p class="meta">📧 abhaypratap.999@gmail.com · 🔗 <a href="http://linkedin.com/in/99abhay" target="_blank">linkedin.com/in/99abhay</a> · 💻 <a href="https://github.com/Abhayyy490" target="_blank">github.com/Abhayyy490</a></p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <div class="card about">
+          <div class="section-title">About</div>
+          <p>I build small data projects to practice cleaning, analysis and visualization. I work with Python (Pandas), SQL and Excel, and I create dashboards in Power BI / Tableau. I am seeking internships and junior roles in data analytics.</p>
+        </div>
+
+        <div class="card projects">
+          <div class="section-title">Projects</div>
+
+          <div class="project">
+            <h3>Sales Data Analysis (Excel / SQL)</h3>
+            <p>Cleaned and analysed sales data to identify revenue trends, seasonal patterns and customer segments. Wrote SQL queries to extract insights and prepared summary dashboards in Excel.</p>
+            <p class="meta">Tools: Excel · SQL · <a href="https://github.com/Abhayyy490" target="_blank">View on GitHub</a></p>
+          </div>
+
+          <div class="project">
+            <h3>Movie Ratings Analysis (Python)</h3>
+            <p>Explored IMDB-style dataset using Python and Pandas. Created visualizations comparing ratings across genres, years, and runtimes.</p>
+            <p class="meta">Tools: Python, Pandas, Matplotlib · <a href="https://github.com/Abhayyy490" target="_blank">View on GitHub</a></p>
+          </div>
+
+          <div class="project">
+            <h3>Interactive Dashboard (Power BI)</h3>
+            <p>Built an interactive KPI dashboard showing sales, profit and regional performance with slicers and drill-downs for stakeholders.</p>
+            <p class="meta">Tools: Power BI · <a href="https://github.com/Abhayyy490" target="_blank">View on GitHub</a></p>
+          </div>
+        </div>
+
+        <div class="card education">
+          <div class="section-title">Education</div>
+          <p><strong>Bachelor of Computer Applications (BCA)</strong> — Final Year<br>Naraina Engineering College, 2022–2025</p>
+        </div>
+      </main>
+
+      <aside class="right">
+        <div class="card contact">
+          <div class="section-title">Contact</div>
+          <div class="contact-row">
+            <div><strong>Email</strong><br>abhaypratap.999@gmail.com</div>
+            <div><strong>LinkedIn</strong><br><a href="http://linkedin.com/in/99abhay" target="_blank">linkedin.com/in/99abhay</a></div>
+            <div><strong>GitHub</strong><br><a href="https://github.com/Abhayyy490" target="_blank">github.com/Abhayyy490</a></div>
+          </div>
+          <div style="margin-top:10px">
+            <a class="button" href="mailto:abhaypratap.999@gmail.com">Email</a>
+            <a class="button" href="http://linkedin.com/in/99abhay" target="_blank">LinkedIn</a>
+            <a class="button" href="https://github.com/Abhayyy490" target="_blank">GitHub</a>
+          </div>
+        </div>
+
+        <div class="card skills">
+          <div class="section-title">Skills</div>
+          <div class="skills">
+            <span>Python</span><span>SQL</span><span>Excel</span><span>Power BI</span><span>Tableau</span><span>Git</span>
+          </div>
+        </div>
+
+        <div class="card certifications">
+          <div class="section-title">Certifications</div>
+          <ul class="cert-list">
+            <li>Deloitte</li>
+            <li>HTML</li>
+            <li>Python</li>
+            <li>Microsoft 365</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+
+      </aside>
+    </div>
+
+    <footer>
+      Built with ❤️ — Edit this site by changing the HTML file. Host on GitHub Pages for free. See README for instructions.
+    </footer>
+  </div>
+</body>
+</html>
